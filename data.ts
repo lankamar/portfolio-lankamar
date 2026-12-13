@@ -159,10 +159,10 @@ export const projects: Project[] = [
   },
   {
     name: "Anonimizador clínico",
-    desc: "Especificación de un anonimizador clínico local con seudonimización reversible y auditable (Ley 25.326 y Resolución 1480/2011). Motor en Python, sin IA; código en desarrollo, todavía no publicado.",
-    stack: ["Python", "Especificación"],
-    href: "https://github.com/lankamar/anonimizador-clinico",
-    linkLabel: "Ver repositorio",
+    desc: "Anonimizador clínico local sin IA: motor de reglas en Python con pruebas y app web que procesa todo en el navegador (Ley 25.326 y Resolución 1480/2011). Prototipo.",
+    stack: ["Python", "React"],
+    href: "https://lankamar.github.io/anonimizador-clinico/",
+    linkLabel: "Ver demo",
     group: "Privacidad y datos",
   },
   {
@@ -416,7 +416,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
   {
     name: "anonimizador-clinico",
-    desc: "Especificación de un anonimizador clínico local con seudonimización reversible y auditable. Motor en Python, sin IA; código en desarrollo.",
+    desc: "Anonimizador clínico local sin IA: motor de reglas en Python con pruebas y app web que procesa en el navegador.",
     language: "Python",
     url: "https://github.com/lankamar/anonimizador-clinico",
   },
