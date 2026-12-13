@@ -112,8 +112,8 @@ export const projects: Project[] = [
     name: "Cardiac ECG Simulator",
     desc: "Motor de simulación electrocardiográfica en Python: 54 arritmias en 12 derivaciones sobre tres capas fisiológicas (tablas morfológicas, modelos paramétricos y ecuaciones de Hodgkin y Huxley), con guía de prebriefing y debriefing según los estándares INACSL. Publicado en Zenodo (DOI 10.5281/zenodo.24326145).",
     stack: ["Python", "NumPy", "Hodgkin-Huxley", "INACSL", "Zenodo"],
-    href: "https://github.com/lankamar/cardiac-ecg-simulator",
-    linkLabel: "Ver repositorio",
+    href: "https://lankamar.github.io/cardiac-ecg-simulator/",
+    linkLabel: "Ver demo",
     group: "Salud y educación",
     image: "/capturas/cardiac-ecg-simulator.webp",
   },
@@ -386,6 +386,7 @@ export const featuredRepos: FeaturedRepo[] = [
     desc: "Motor Python de 54 arritmias en 12 derivaciones con tres capas fisiológicas y marco INACSL de simulación clínica. DOI en Zenodo.",
     language: "Python",
     url: "https://github.com/lankamar/cardiac-ecg-simulator",
+    demo: "https://lankamar.github.io/cardiac-ecg-simulator/",
   },
   {
     name: "shock-room-simulator",
