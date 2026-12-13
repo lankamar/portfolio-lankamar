@@ -1,47 +1,62 @@
 # LANKAMAR — Portfolio profesional
 
-Sitio profesional de Marcelo Omar Lancry Kamycki. Presenta trayectoria en Enfermería, gestión hospitalaria, docencia, tecnología educativa e inteligencia artificial aplicada, junto con proyectos, publicaciones y un registro documental de formación continua.
+> **Sitio en línea:** [lankamar.github.io](https://lankamar.github.io/) · espejo en Hostinger
 
-## Arquitectura del sitio
+| Portada | Proyectos con demo y captura |
+|---|---|
+| ![Portada del portfolio con presentación, actualidad y publicaciones](docs/img/portada.webp) | ![Página de proyectos con capturas de cada demo](docs/img/proyectos.webp) |
 
-- **Interfaz:** React, TypeScript y Vite.
-- **Datos de trayectoria y contadores:** `data.ts`.
-- **Catálogo de formación continua:** `public/certificaciones.json`; su búsqueda pública se encuentra en `/credenciales/`.
-- **Fichas documentales locales:** `public/credenciales/<identificador>/`. Estas fichas son descripciones del archivo documental y no sustituyen la validación de una institución emisora.
-- **Currículums:** tres perfiles (tecnología/IA, salud/gestión y académico) disponibles mediante el circuito de solicitud y verificación por correo. Los PDF privados y el servicio de descarga se administran en infraestructura separada y no se incorporan al repositorio público.
-- **Construcción:** `npm run build`, con generación de rutas estáticas y control de archivos públicos mediante `scripts/check-public.py`.
-- **Publicación:** integración del repositorio con el despliegue web; el servicio de solicitudes de CV utiliza un backend independiente.
+Sitio profesional de Marcelo Omar Lancry Kamycki, Licenciado en Enfermería y Jefe de Enfermería de Clínica Médica en el Hospital de Clínicas «José de San Martín» (UBA). Reúne trayectoria clínica y de gestión, docencia, publicaciones con DOI, proyectos de software con demo y un registro verificable de formación continua.
 
-## Estructura principal
+## Qué problema resuelve
 
-- `pages/`: vistas principales de la aplicación.
-- `components/`: componentes reutilizables.
-- `public/`: recursos estáticos y catálogo de credenciales.
-- `seo/`: metadatos de las rutas públicas.
-- `scripts/`: construcción, validación y preparación del despliegue.
-- `CV-001_ESTADO.md`: bitácora del circuito de solicitud de CV.
+Un perfil que combina 35 años de práctica clínica con desarrollo de software asistido por IA no encaja en un CV tradicional ni en un perfil de GitHub. El sitio responde a tres necesidades:
+
+- **Mostrar el trabajo funcionando.** Cada proyecto lleva su demo o su repositorio, y una captura.
+- **Respaldar cada afirmación.** Las publicaciones enlazan su DOI y las credenciales su ficha documental.
+- **Proteger datos personales.** Los CV completos no son públicos: se piden por correo y se entregan con un enlace verificado de un solo uso.
+
+**Destinatarios:** equipos que buscan perfiles junior en desarrollo o IA aplicada a salud, instituciones académicas y colegas de enfermería y educación.
+
+## Decisiones de diseño y por qué
+
+1. **React + Vite con rutas estáticas generadas.** Es una aplicación de una sola página, pero `scripts/build-static.mjs` genera un `index.html` con metadatos propios para cada ruta (`seo/`). Así cada sección se indexa y se comparte con su título y descripción.
+   - *Alternativa descartada:* SPA pura, en la que todas las rutas compartían los metadatos de la portada.
+2. **Datos separados de la interfaz.** Proyectos, repositorios, trayectoria y contadores viven en `data.ts`, y el catálogo de formación en `public/certificaciones.json`. Actualizar el contenido no requiere tocar componentes.
+3. **Control automático de lo que se publica.** `scripts/check-public.py` revisa el artefacto antes de publicarlo y falla si encuentra archivos privados, bases de datos o secretos. Responde a un riesgo concreto: el sitio convive con un servicio de CV que maneja datos personales.
+4. **CV por solicitud, no por descarga directa.** Los tres perfiles de CV (tecnología/IA, salud/gestión y académico) se entregan tras verificar el correo. Los PDF y el backend viven fuera del repositorio. El detalle está en `CV-001_ESTADO.md`.
+5. **Fichas documentales en lugar de afirmaciones sueltas.** Cada credencial tiene su ficha. El sitio aclara que una ficha local no reemplaza la validación de la institución emisora.
+
+## Estructura
+
+- `pages/`: vistas (Sobre mí, Trayectoria, Proyectos, Publicaciones, Docencia, Repositorios, Contacto, CV).
+- `components/`: navegación, pie y redes.
+- `data.ts`: contenido estructurado.
+- `public/`: recursos estáticos, capturas (`capturas/`), credenciales, página de videos y circuito de CV.
+- `seo/`: metadatos por ruta.
+- `scripts/`: construcción estática, control de archivos públicos y preparación de despliegues.
 
 ## Desarrollo local
 
-Requisitos: Node.js compatible con las versiones fijadas en `package.json`.
+Requisitos: Node.js 20 o superior.
 
 ```bash
 npm ci
-npm run dev
+npm run dev      # servidor de desarrollo
+npm run build    # compila, genera rutas estáticas y corre el control de archivos públicos
 ```
 
-Para comprobar el artefacto público:
+El resultado de `dist/` se publica en el repositorio del sitio (GitHub Pages) y en Hostinger.
 
-```bash
-npm run build
-```
+## Estado y próximos pasos
 
-No se deben publicar secretos, documentos personales originales, bases de datos ni archivos privados del servicio de CV.
+- Publicado y en uso, con el circuito de CV habilitado. El QA final de descarga en móvil sigue pendiente (ver `CV-001_ESTADO.md`).
+- Próximos pasos: demo propia para los proyectos que hoy solo tienen repositorio y publicación automática desde este repositorio.
 
-## Procedencia técnica
+## Cómo se construyó
 
-El repositorio se creó originalmente mediante una plantilla de Google AI Studio, como indica la referencia histórica «Generated from» que GitHub presenta en su interfaz. La plantilla identifica el punto de partida del repositorio; no describe la autoría de los contenidos académicos, los desarrollos posteriores ni la administración actual del sitio LANKAMAR.
+El repositorio partió de una plantilla de Google AI Studio, como indica la referencia «Generated from» de GitHub. Los contenidos, la arquitectura posterior y la administración del sitio son del autor. El desarrollo se hace con agentes de IA bajo un método propio: primero se especifican el problema y los criterios de aceptación, después se prototipa, y cada salida se revisa y se prueba en uso real antes de publicarla.
 
-## Verificación documental
+---
 
-Las constancias se clasifican según su naturaleza (título, curso, participación, actividad académica). Un enlace a una ficha documental local no debe confundirse con un mecanismo de comprobación institucional oficial.
+*Investigación de Marcelo, basada en evidencia y a la espera de la revisión de sus pares.*

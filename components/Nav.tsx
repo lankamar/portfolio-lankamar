@@ -1,12 +1,13 @@
 import React, { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 
-const items = [
+const items: { to: string; label: string; ext?: boolean }[] = [
   { to: "/", label: "Sobre mí" },
   { to: "/trayectoria", label: "Trayectoria" },
   { to: "/proyectos", label: "Proyectos" },
   { to: "/publicaciones", label: "Publicaciones" },
   { to: "/docencia", label: "Docencia" },
+  { to: "/videos/", label: "Videos", ext: true },
   { to: "/repositorios", label: "Repositorios" },
   { to: "/contacto", label: "Contacto" },
   { to: "/cv", label: "CV" },
@@ -42,6 +43,9 @@ export default function Nav() {
         <ul className={`nav-links ${open ? "open" : ""}`} id="menu-principal">
           {items.map((item) => (
             <li key={item.to}>
+              {item.ext ? (
+                <a href={item.to}>{item.label}</a>
+              ) : (
               <NavLink
                 to={item.to}
                 className={({ isActive }) => (isActive ? "active" : "")}
@@ -49,6 +53,7 @@ export default function Nav() {
               >
                 {item.label}
               </NavLink>
+              )}
             </li>
           ))}
         </ul>
