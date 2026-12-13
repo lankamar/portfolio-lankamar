@@ -410,7 +410,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
   {
     name: "qr-hospitalario",
-    desc: "Gestión de equipos hospitalarios con QR en el punto de uso: inventario, estado y trazabilidad desde el celular.",
+    desc: "Extensión de Chrome que genera QR personalizados con logo e historial local, sin conexión, para servicios de salud.",
     language: "JavaScript",
     url: "https://github.com/lankamar/qr-hospitalario",
   },
