@@ -29,8 +29,8 @@ export type NewsItem = { date: string; text: string; href?: string };
 export const news: NewsItem[] = [
   {
     date: "2026",
-    text: "Pre-print sobre alineamiento pragmático de modelos de lenguaje publicado en Zenodo (DOI 10.5281/zenodo.18904437).",
-    href: "https://doi.org/10.5281/zenodo.18904437",
+    text: "Pre-print sobre alineamiento pragmático de modelos de lenguaje publicado en Zenodo (DOI 10.5281/zenodo.24268720).",
+    href: "https://doi.org/10.5281/zenodo.24268720",
   },
   {
     date: "2026",
@@ -68,11 +68,11 @@ export type Publication = {
 export const publications: Publication[] = [
   {
     title:
-      "Pragmatic Alignment of Large Language Models through Intensity-Weighted Feedback Markers",
+      "Pragmatic Alignment of Large Language Models through Intensity-Weighted Feedback Markers: An Empirical Field Study",
     type: "Pre-print",
-    date: "marzo 2026",
-    detail: "Zenodo · DOI 10.5281/zenodo.18904437 · CC BY 4.0",
-    href: "https://doi.org/10.5281/zenodo.18904437",
+    date: "noviembre 2026 (versión 2.0.0; primera versión: marzo 2026)",
+    detail: "Zenodo · DOI 10.5281/zenodo.24268720 · CC BY 4.0",
+    href: "https://doi.org/10.5281/zenodo.24268720",
   },
   {
     title: "Simulador ECG: Codiseño Agéntico para la Educación en Salud",
