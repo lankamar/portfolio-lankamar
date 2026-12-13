@@ -159,8 +159,8 @@ export const projects: Project[] = [
   },
   {
     name: "Anonimizador clínico",
-    desc: "Anonimización local de datos clínicos compatible con la Ley 25.326. Procesa sin enviar información a la nube.",
-    stack: ["Python", "NLP"],
+    desc: "Especificación de un anonimizador clínico local con seudonimización reversible y auditable (Ley 25.326 y Resolución 1480/2011). Sin código todavía.",
+    stack: ["Especificación"],
     href: "https://github.com/lankamar/anonimizador-clinico",
     linkLabel: "Ver repositorio",
     group: "Privacidad y datos",
@@ -416,7 +416,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
   {
     name: "anonimizador-clinico",
-    desc: "Anonimizador local de datos clínicos compatible con la Ley 25.326: procesa en la máquina, sin subir historias a la nube.",
+    desc: "Especificación de un anonimizador clínico local con seudonimización reversible y auditable. Sin código todavía.",
     language: "Python",
     url: "https://github.com/lankamar/anonimizador-clinico",
   },
