@@ -404,7 +404,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
   {
     name: "simulador-bic",
-    desc: "App Flutter que reproduce bombas de infusión continua: cálculo de goteo, programación y alarmas para práctica segura.",
+    desc: "Simulador de bombas de infusión para enfermería: base de 7 bombas y 101 alarmas, dashboard en Streamlit y app Flutter en desarrollo.",
     language: "Dart",
     url: "https://github.com/lankamar/simulador-bic",
   },
