@@ -3,6 +3,20 @@ import { teaching } from "../data";
 
 const COURSE_API_BASE = "https://teal-gnat-607186.hostingersite.com/cv-api/course";
 const STORAGE_KEY = "lankamar_course_nlm_session_v1";
+const NOTEBOOK_URL = "https://notebook.google.com/notebook/e27c9b58-511e-49c7-a1ff-76ee82bc20d5";
+
+// La Clase 03 se retiró del Módulo 1: se filtra y se renumeran las demás (00–04).
+const fixAula = (modules: CourseModule[]): CourseModule[] =>
+  modules.map((m) =>
+    m.id === "practica"
+      ? {
+          ...m,
+          videos: m.videos
+            .filter((v) => v.id !== "v03")
+            .map((v, i) => ({ ...v, code: "Clase " + String(i).padStart(2, "0") })),
+        }
+      : m
+  );
 
 type VideoItem = {
   id: string;
@@ -53,16 +67,34 @@ export default function Teaching() {
   useEffect(() => {
     try {
       const raw = sessionStorage.getItem(STORAGE_KEY);
-      if (!raw) return;
-      const parsed = JSON.parse(raw) as CourseSession;
-      if (parsed && parsed.expires_at && parsed.expires_at * 1000 > Date.now()) {
-        setSession(parsed);
-      } else {
-        sessionStorage.removeItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw) as CourseSession;
+        if (parsed && parsed.expires_at && parsed.expires_at * 1000 > Date.now()) {
+          setSession({ ...parsed, modules: fixAula(parsed.modules || []) });
+        } else {
+          sessionStorage.removeItem(STORAGE_KEY);
+        }
       }
     } catch {
       // ignore invalid storage
     }
+
+    // Auto-ingreso del titular: la extensión de Chrome LANKAMAR emite este evento.
+    const onOwnerSession = (e: Event) => {
+      try {
+        const detail = (e as CustomEvent).detail;
+        const q = detail ?? JSON.parse(sessionStorage.getItem(STORAGE_KEY) || "null");
+        if (q && q.expires_at) {
+          const v = { ...q, modules: fixAula(q.modules || []) };
+          sessionStorage.setItem(STORAGE_KEY, JSON.stringify(v));
+          setSession(v);
+        }
+      } catch {
+        // ignore
+      }
+    };
+    window.addEventListener("lankamar:owner-session", onOwnerSession);
+    return () => window.removeEventListener("lankamar:owner-session", onOwnerSession);
   }, []);
 
   const handleLogin = async (e: React.FormEvent) => {
@@ -98,9 +130,9 @@ export default function Teaching() {
 
       const newSession: CourseSession = {
         student: data.student,
-        notebook_url: data.notebook_url,
+        notebook_url: NOTEBOOK_URL,
         expires_at: data.expires_at,
-        modules: data.modules,
+        modules: fixAula(data.modules),
       };
       setSession(newSession);
       setActiveModuleId("practica");
@@ -200,7 +232,7 @@ export default function Teaching() {
 
       <section className="card aula-card" aria-labelledby="aula-privada-heading">
         <div className="cv-step-badge">
-          Aula Privada · Curso 01 · 17 videos + Cuaderno oficial
+          Aula Privada · Curso 01 · 16 videos + Cuaderno oficial
         </div>
         <h2 id="aula-privada-heading" style={{ marginTop: "0.35rem" }}>
           Gemini Notebook / NotebookLM desde adentro
@@ -380,7 +412,7 @@ export default function Teaching() {
               <div className="aula-userbar-actions">
                 <a
                   className="btn btn-outline"
-                  href={session.notebook_url}
+                  href={NOTEBOOK_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                 >

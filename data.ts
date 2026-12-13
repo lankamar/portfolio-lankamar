@@ -109,12 +109,22 @@ export const projects: Project[] = [
     image: "/capturas/una-salud.png",
   },
   {
+    name: "Cardiac ECG Simulator",
+    desc: "Motor de simulación electrocardiográfica en Python: 54 arritmias en 12 derivaciones sobre tres capas fisiológicas (tablas morfológicas, modelos paramétricos y ecuaciones de Hodgkin y Huxley), con guía de prebriefing y debriefing según los estándares INACSL. Publicado en Zenodo (DOI 10.5281/zenodo.24326145).",
+    stack: ["Python", "NumPy", "Hodgkin-Huxley", "INACSL", "Zenodo"],
+    href: "https://github.com/lankamar/cardiac-ecg-simulator",
+    linkLabel: "Ver repositorio",
+    group: "Salud y educación",
+    image: "/capturas/cardiac-ecg-simulator.webp",
+  },
+  {
     name: "ECG Simulator",
     desc: "Simulador de arritmias con doce derivaciones y ECG en tiempo real para formación de enfermería. Demo pública.",
     stack: ["TypeScript", "React", "IA"],
     href: "https://ecg-simulator2.vercel.app",
     linkLabel: "Ver demo",
     group: "Salud y educación",
+    image: "/capturas/ecg-simulator.webp",
   },
   {
     name: "SiBIC — Simulador de bombas de infusión",
@@ -134,9 +144,10 @@ export const projects: Project[] = [
     name: "Shock Room Simulator",
     desc: "Monitor multiparamétrico para entrenamiento en shock room: escenarios de terapia intensiva con signos vitales en tiempo real.",
     stack: ["TypeScript"],
-    href: "https://github.com/lankamar/shock-room-simulator",
-    linkLabel: "Ver repositorio",
+    href: "https://lankamar.github.io/shock-room-simulator/",
+    linkLabel: "Ver demo",
     group: "Salud y educación",
+    image: "/capturas/shock-room-simulator.webp",
   },
   {
     name: "Lector Alonso",
@@ -174,9 +185,10 @@ export const projects: Project[] = [
     name: "Aprende Google Cloud",
     desc: "Curso interactivo de doce capítulos con narración para aprender Google Cloud desde cero. Publicado en GitHub Pages.",
     stack: ["HTML", "Narración"],
-    href: "https://github.com/lankamar/aprende-que-es-google-cloud",
-    linkLabel: "Ver repositorio",
+    href: "https://lankamar.github.io/aprende-que-es-google-cloud/",
+    linkLabel: "Ver demo",
     group: "Educación",
+    image: "/capturas/aprende-google-cloud.webp",
   },
   {
     name: "Lankamar Link",
@@ -370,10 +382,17 @@ export type FeaturedRepo = {
 
 export const featuredRepos: FeaturedRepo[] = [
   {
+    name: "cardiac-ecg-simulator",
+    desc: "Motor Python de 54 arritmias en 12 derivaciones con tres capas fisiológicas y marco INACSL de simulación clínica. DOI en Zenodo.",
+    language: "Python",
+    url: "https://github.com/lankamar/cardiac-ecg-simulator",
+  },
+  {
     name: "shock-room-simulator",
     desc: "Monitor multiparamétrico para entrenar reconocimiento de ritmos y respuesta en shock room, sin depender de un equipo físico.",
     language: "TypeScript",
     url: "https://github.com/lankamar/shock-room-simulator",
+    demo: "https://lankamar.github.io/shock-room-simulator/",
   },
   {
     name: "ecg-simulator",
@@ -393,12 +412,6 @@ export const featuredRepos: FeaturedRepo[] = [
     desc: "Gestión de equipos hospitalarios con QR en el punto de uso: inventario, estado y trazabilidad desde el celular.",
     language: "JavaScript",
     url: "https://github.com/lankamar/qr-hospitalario",
-  },
-  {
-    name: "smart-pump-tracker",
-    desc: "Seguimiento de bombas de infusión inteligentes: nutrición, flujo de trabajo y control de los equipos en uso.",
-    language: "TypeScript",
-    url: "https://github.com/lankamar/smart-pump-tracker",
   },
   {
     name: "anonimizador-clinico",

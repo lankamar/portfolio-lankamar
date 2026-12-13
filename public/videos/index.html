@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videos públicos · Marcelo Lancry Kamycki</title>
+  <meta name="description" content="Clases, videos y shorts públicos de Marcelo Omar Lancry Kamycki. Se reproducen desde YouTube con su reproductor oficial.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="/favicon-32.png">
+  <meta name="theme-color" content="#0b0d12">
+  <style>
+    :root{
+      --bg:#0b0d12; --panel:#141821; --panel-2:#1b2130; --text:#e9e9ec;
+      --muted:#a7adb9; --accent:#e8614d; --line:#263042; --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+    a{color:var(--accent)}
+    .wrap{max-width:1120px;margin:0 auto;padding:24px 20px 64px}
+    header.site{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 22px;border-bottom:1px solid var(--line)}
+    header.site .brand{font-weight:700;letter-spacing:.2px;text-decoration:none;color:var(--text)}
+    header.site nav{display:flex;gap:16px;flex-wrap:wrap}
+    header.site nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+    header.site nav a:hover{color:var(--text)}
+    .eyebrow{display:inline-block;margin:34px 0 8px;padding:6px 10px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+    h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.12;margin:.2rem 0 .6rem}
+    .lead{color:var(--muted);max-width:70ch;font-size:1.02rem;margin:0 0 8px}
+    .note{color:var(--muted);font-size:.88rem;margin:14px 0 0}
+    .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:40px 0 16px}
+    .section-head h2{font-size:1.25rem;margin:0}
+    .section-head span{color:var(--muted);font-size:.85rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+    .grid.shorts{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+    .shorts-block{max-width:760px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+    .player{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;border:0;padding:0;width:100%;display:block}
+    .player img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92;transition:opacity .2s}
+    .player:hover img{opacity:1}
+    .card.short .player{aspect-ratio:9/16}
+    .card.short .player img{object-fit:contain;background:#000}
+    .player .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    .player .play span{width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.62);border:2px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;transition:transform .15s}
+    .card.short .player .play span{width:52px;height:52px}
+    .player:hover .play span{transform:scale(1.06)}
+    .player .play svg{width:26px;height:26px;fill:#fff;margin-left:3px}
+    .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);border-radius:5px;padding:2px 7px;font-size:.72rem;font-weight:600;letter-spacing:.02em;color:#fff}
+    .card-body{padding:14px 16px 16px}
+    .card-body h2{font-size:1.02rem;margin:0 0 6px;line-height:1.3}
+    .card.short .card-body{padding:12px 13px 14px}
+    .card.short .card-body h2{font-size:.92rem}
+    .card-body h2 a{color:var(--text);text-decoration:none}
+    .card-body h2 a:hover{color:var(--accent)}
+    .card-body p{margin:0;color:var(--muted);font-size:.9rem}
+    .card.short .card-body p{font-size:.84rem}
+    .meta{margin:0 0 6px;color:var(--muted);font-size:.68rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700}
+    .cta{margin-top:44px;padding:22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .cta p{margin:0;color:var(--muted)}
+    .btn{display:inline-block;padding:11px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:650}
+    .btn:hover{filter:brightness(1.06)}
+    footer{margin-top:34px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:18px}
+    footer a{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/">Marcelo Lancry Kamycki</a>
+      <nav>
+        <a href="/docencia/">Docencia</a>
+        <a href="/trayectoria/">Trayectoria</a>
+        <a href="/proyectos/">Proyectos</a>
+        <a href="/contacto/">Contacto</a>
+      </nav>
+    </header>
+
+    <span class="eyebrow">Material abierto</span>
+    <h1>Videos públicos</h1>
+    <p class="lead">Clases, videos y shorts públicos. Se reproducen desde YouTube con su reproductor oficial, sin descargar ni copiar el material.</p>
+    <p class="note">Si un video no carga, se puede abrir directamente en YouTube desde el título.</p>
+
+    <div class="section-head">
+      <h2>Clases y videos</h2>
+      <span id="count-videos"></span>
+    </div>
+    <main class="grid" id="grid-videos"></main>
+
+    <div class="shorts-block">
+      <div class="section-head">
+        <h2>Shorts</h2>
+        <span id="count-shorts"></span>
+      </div>
+      <main class="grid shorts" id="grid-shorts"></main>
+    </div>
+
+    <section class="cta">
+      <p>¿Buscás el aula completa con el recorrido de Gemini Notebook / NotebookLM?</p>
+      <a class="btn" href="/docencia/">Ir a Docencia</a>
+    </section>
+
+    <footer>
+      Marcelo Omar Lancry Kamycki · <a href="/">lankamar.github.io</a>
+    </footer>
+  </div>
+
+  <script>
+    // Para sumar videos: agregar { id, title, desc, dur, thumb } con el ID de YouTube.
+    const VIDEOS = [
+      {
+        id: "ePtkiNh92Lg",
+        title: "Clase 01 · Personalización de ChatGPT",
+        desc: "Aprendé a configurar el contexto y las instrucciones personalizadas de ChatGPT para obtener respuestas precisas.",
+        dur: "16:36",
+        thumb: "https://i.ytimg.com/vi/ePtkiNh92Lg/hqdefault.jpg"
+      },
+      {
+        id: "RtiHl511BMM",
+        title: "10 de julio de 2025",
+        desc: "Un espacio de creación transmedia.",
+        dur: "3:00",
+        thumb: "https://i.ytimg.com/vi/RtiHl511BMM/maxresdefault.jpg"
+      },
+      {
+        id: "pJiEjb1-jtU",
+        title: "23 de julio de 2025",
+        desc: "La IA ya no es ciencia ficción: su impacto en la salud y si estamos preparados en Argentina.",
+        dur: "2:26",
+        thumb: "https://i.ytimg.com/vi/pJiEjb1-jtU/maxresdefault.jpg"
+      },
+      {
+        id: "cIwaYRCiaQU",
+        title: "Breve Historia de la IA",
+        desc: "",
+        dur: "6:46",
+        thumb: "https://i.ytimg.com/vi/cIwaYRCiaQU/maxresdefault.jpg"
+      },
+      {
+        id: "aFAfhV4MdOc",
+        title: "¿Por qué razonadores?",
+        desc: "",
+        dur: "6:07",
+        thumb: "https://i.ytimg.com/vi/aFAfhV4MdOc/maxresdefault.jpg"
+      }
+    ];
+
+    const SHORTS = [
+      {
+        id: "69HEROWvlWY",
+        title: "10 de marzo de 2026",
+        desc: "",
+        dur: "0:56",
+        thumb: "https://i.ytimg.com/vi/69HEROWvlWY/oardefault.jpg"
+      },
+      {
+        id: "SwxornoPcDY",
+        title: "31 de octubre de 2026",
+        desc: "",
+        dur: "1:29",
+        thumb: "https://i.ytimg.com/vi/SwxornoPcDY/oardefault.jpg"
+      },
+      {
+        id: "wLTqk7e1JIc",
+        title: "El Equilibrista Mental: la prueba de una inteligencia superior (según F. Scott Fitzgerald)",
+        desc: "",
+        dur: "2:52",
+        thumb: "https://i.ytimg.com/vi/wLTqk7e1JIc/oardefault.jpg"
+      }
+    ];
+
+    function makeCard(v, isShort) {
+      const el = document.createElement("article");
+      el.className = "card" + (isShort ? " short" : "");
+
+      const btn = document.createElement("button");
+      btn.className = "player";
+      btn.type = "button";
+      btn.setAttribute("aria-label", "Reproducir: " + v.title);
+
+      const img = document.createElement("img");
+      img.loading = "lazy";
+      img.decoding = "async";
+      img.alt = "";
+      img.src = v.thumb || ("https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg");
+      img.addEventListener("error", () => {
+        if (img.dataset.fb) return;
+        img.dataset.fb = "1";
+        img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg";
+      });
+
+      const play = document.createElement("span");
+      play.className = "play";
+      play.innerHTML = '<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
+
+      btn.appendChild(img);
+      btn.appendChild(play);
+
+      if (v.dur) {
+        const d = document.createElement("span");
+        d.className = "dur";
+        d.textContent = v.dur;
+        btn.appendChild(d);
+      }
+
+      btn.addEventListener("click", () => {
+        const iframe = document.createElement("iframe");
+        iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(v.id) +
+          "?autoplay=1&rel=0&modestbranding=1";
+        iframe.title = v.title;
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        btn.replaceWith(iframe);
+      });
+
+      const body = document.createElement("div");
+      body.className = "card-body";
+
+      const meta = document.createElement("p");
+      meta.className = "meta";
+      meta.textContent = isShort ? "Short" : "Video";
+
+      const h2 = document.createElement("h2");
+      const link = document.createElement("a");
+      link.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(v.id);
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = v.title;
+      h2.appendChild(link);
+
+      body.appendChild(meta);
+      body.appendChild(h2);
+
+      if (v.desc) {
+        const p = document.createElement("p");
+        p.textContent = v.desc;
+        body.appendChild(p);
+      }
+
+      el.appendChild(btn);
+      el.appendChild(body);
+      return el;
+    }
+
+    const gridVideos = document.getElementById("grid-videos");
+    const gridShorts = document.getElementById("grid-shorts");
+
+    VIDEOS.forEach(v => gridVideos.appendChild(makeCard(v, false)));
+    SHORTS.forEach(v => gridShorts.appendChild(makeCard(v, true)));
+
+    document.getElementById("count-videos").textContent = VIDEOS.length + (VIDEOS.length === 1 ? " video" : " videos");
+    document.getElementById("count-shorts").textContent = SHORTS.length + (SHORTS.length === 1 ? " short" : " shorts");
+  </script>
+</body>
+</html>
