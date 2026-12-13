@@ -167,7 +167,7 @@ export const projects: Project[] = [
   },
   {
     name: "Nurse Eval AI",
-    desc: "Evaluación de desempeño de enfermería asistida por IA conversacional. Piloto en el Hospital de Clínicas (UBA).",
+    desc: "Prototipo de evaluación de desempeño de enfermería guiada por un chatbot, con rúbrica de 25 ítems y PDF verificable.",
     stack: ["Python", "LLM"],
     href: "https://github.com/lankamar/nurse-eval-ai",
     linkLabel: "Ver repositorio",
@@ -422,7 +422,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
   {
     name: "nurse-eval-ai",
-    desc: "Evaluación de desempeño de enfermería asistida por IA conversacional, con rúbricas y devolución trazable.",
+    desc: "Prototipo de evaluación de desempeño de enfermería guiada por un chatbot, con rúbrica de 25 ítems, puntaje automático y PDF verificable.",
     language: "Python",
     url: "https://github.com/lankamar/nurse-eval-ai",
   },
