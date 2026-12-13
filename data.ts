@@ -183,7 +183,7 @@ export const projects: Project[] = [
   },
   {
     name: "Aprende Google Cloud",
-    desc: "Curso interactivo de doce capítulos con narración para aprender Google Cloud desde cero. Publicado en GitHub Pages.",
+    desc: "Storybook interactivo para aprender Google Cloud desde cero: diez capítulos con narración y datos verificados en la documentación oficial.",
     stack: ["HTML", "Narración"],
     href: "https://lankamar.github.io/aprende-que-es-google-cloud/",
     linkLabel: "Ver demo",
@@ -434,7 +434,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
   {
     name: "aprende-que-es-google-cloud",
-    desc: "Curso interactivo de 12 capítulos con narración para aprender Google Cloud desde cero.",
+    desc: "Storybook interactivo para aprender Google Cloud desde cero: portada, 10 capítulos y cierre, con narración.",
     language: "HTML",
     url: "https://github.com/lankamar/aprende-que-es-google-cloud",
     demo: "https://lankamar.github.io/aprende-que-es-google-cloud/",
