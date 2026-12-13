@@ -151,7 +151,7 @@ export const projects: Project[] = [
   },
   {
     name: "Lector Alonso",
-    desc: "Extensión de Chrome más backend en FastAPI que lee en voz alta la selección, un documento completo o texto capturado por OCR. Sin nube ni claves de API.",
+    desc: "Extensión de Chrome más backend en FastAPI que lee en voz alta la selección, un documento completo o texto capturado por OCR. La voz se sintetiza con edge-tts, sin clave de API.",
     stack: ["Python", "FastAPI", "Chrome MV3", "OCR"],
     href: "https://github.com/lankamar/lector-alonso",
     linkLabel: "Ver repositorio",
@@ -428,7 +428,7 @@ export const featuredRepos: FeaturedRepo[] = [
   },
   {
     name: "lector-alonso",
-    desc: "Extensión de Chrome y backend TTS local: lee selecciones, documentos y OCR en español sin nube ni claves de API.",
+    desc: "Extensión de Chrome y backend TTS propio: lee selecciones, documentos y OCR en español con edge-tts, sin clave de API.",
     language: "Python",
     url: "https://github.com/lankamar/lector-alonso",
   },
