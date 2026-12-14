@@ -7,8 +7,12 @@ jobs:
   ftp-deploy:
     runs-on: ubuntu-latest
     steps:
+      # El código vive ahora en lankamar/lankamar.github.io (unificado el 13/12/2026).
+      # Este workflow queda acá porque los secretos FTP de Hostinger están en este repo.
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          repository: lankamar/lankamar.github.io
 
       - name: Use Node.js
         uses: actions/setup-node@v4

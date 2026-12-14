@@ -1,5 +1,8 @@
 # LANKAMAR — Portfolio profesional
 
+> **El código se mudó a [lankamar.github.io](https://github.com/lankamar/lankamar.github.io)** el 13/12/2026, con todo este historial incluido. Allí se edita y desde allí se publica la página.
+> Este repositorio queda como **antecedente** y como **puente hacia el espejo de Hostinger**: su workflow manual «Deploy to Hostinger» descarga el código de lankamar.github.io, lo arma y lo sube por FTP, porque las credenciales de Hostinger están guardadas acá.
+
 > **Sitio en línea:** [lankamar.github.io](https://lankamar.github.io/) · espejo en Hostinger
 
 | Portada | Proyectos con demo y captura |
